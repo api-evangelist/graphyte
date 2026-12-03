@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Graphyte is a durable carbon removal company that uses engineered carbon casting technology to permanently store billions of tonnes of CO₂ in wood-based products. It partners with farmers, foresters, and rural communities to convert agricultural and timber waste into carbon‑rich material, offering scalable, low‑cost solutions for corporate sustainability goals. Backed by investors such as Breakthrough Energy Ventures and Sumitomo, Graphyte aims to deliver 1.8 million tonnes of carbon removal annually by 2030, providing verifiable credits with a 1,000‑year durability.
+Graphyte delivers engineered carbon removal systems that convert agricultural and forestry residues into stable carbon stored for over a thousand years. The company operates at scale, offering community‑integrated projects that lock away carbon while providing economic benefits to local partners. Their platform includes a suite of tools for measuring impact, engaging communities, and managing long‑term carbon storage, positioning Graphyte as a leader in sustainable carbon sequestration solutions.
 
-**Areas:** Carbon Removal · Forestry · Climate Tech · Rural Communities
+**Areas:** Carbon · Sustainability · ClimateTech · CarbonRemoval · Agriculture
 
 ## Graphyte on APIs.io
 
@@ -91,11 +91,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 4.7** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 5.6** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
